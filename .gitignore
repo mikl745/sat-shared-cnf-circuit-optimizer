@@ -1,0 +1,13 @@
+.DS_Store
+/.idea/
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/deps/
+/out.bench
+/examples/*.opt.bench
+__pycache__/
+*.pyc
+*.log
+*.tmp

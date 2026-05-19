@@ -1,0 +1,17 @@
+INPUT(x4)
+INPUT(x3)
+INPUT(z2)
+INPUT(z3)
+
+z5 = XOR(z3, x3)
+z6 = XOR(x3, x4)
+z7 = OR(z5, z6)
+z8 = XOR(z5, x4)
+z9 = XOR(z7, z8)
+z4 = XOR(z2, z3)
+z11 = AND(z4, z9)
+z10 = XOR(z4, z9)
+
+OUTPUT(z8)
+OUTPUT(z11)
+OUTPUT(z10)

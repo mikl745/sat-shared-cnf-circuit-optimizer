@@ -1,0 +1,9 @@
+INPUT(a)
+INPUT(b)
+OUTPUT(f)
+
+x1 = AND(a, b)
+na = NOT(a)
+nb = NOT(b)
+x2 = NOR(na, nb)
+f = OR(x1, x2)

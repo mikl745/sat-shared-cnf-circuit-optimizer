@@ -1,0 +1,8 @@
+INPUT(a)
+INPUT(b)
+OUTPUT(f)
+
+na = NOT(a)
+nb = NOT(b)
+f0 = NOR(na, nb)
+f = BUF(f0)

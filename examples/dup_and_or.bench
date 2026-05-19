@@ -1,0 +1,7 @@
+INPUT(a)
+INPUT(b)
+OUTPUT(f)
+
+x1 = AND(a, b)
+x2 = AND(a, b)
+f = OR(x1, x2)

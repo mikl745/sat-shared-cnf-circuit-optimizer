@@ -1,0 +1,33 @@
+INPUT(x0)
+INPUT(x1)
+INPUT(x2)
+INPUT(x3)
+INPUT(x4)
+
+OUTPUT(y0)
+OUTPUT(y1)
+OUTPUT(y2)
+
+# Sum of x0, x1, x2
+xor01 = XOR(x0, x1)
+and01 = AND(x0, x1)
+
+sum012 = XOR(xor01, x2)
+carry02 = AND(xor01, x2)
+carry012 = OR(and01, carry02)
+
+# Add x3, x4, and sum012
+xor34 = XOR(x3, x4)
+and34 = AND(x3, x4)
+
+y0 = XOR(xor34, sum012)
+carry34s = AND(xor34, sum012)
+carry345 = OR(and34, carry34s)
+
+# Add the two carry bits
+y1 = XOR(carry012, carry345)
+y2 = AND(carry012, carry345)
+
+dummy1 = XOR(x0, x4)
+dummy2 = AND(x1, x3)
+dummy3 = OR(dummy1, dummy2)

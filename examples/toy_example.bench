@@ -1,0 +1,13 @@
+INPUT(a)
+INPUT(b)
+INPUT(c)
+INPUT(d)
+INPUT(e)
+x1 = AND(a, b)
+x2 = AND(x1, c)
+x3 = AND(a, c)
+x4 = AND(x2, x3)
+x5 = AND(x4, d)
+x6 = AND(x5, e)
+
+OUTPUT(x6)
